@@ -1,0 +1,1035 @@
+{
+        "_id" : ObjectId("68811221b83922f18c661ce8"),
+        "name" : "Bhuvana J S",
+        "email" : "bhuvanajs02@gmail.com",
+        "mobile" : "9901092723",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881141bb83922f18c661cee"),
+        "name" : "Gopi -D",
+        "email" : "gopipalaniyammal@gmail.com",
+        "mobile" : "6369927661",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("688119e8b83922f18c661d23"),
+        "name" : "Baldev Singh",
+        "email" : "baldevsingh29296@gmail.com",
+        "mobile" : "9100857318",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("688122ccb83922f18c661d4c"),
+        "name" : "Aravind S",
+        "email" : "aravindjesus4207@gmail.com",
+        "mobile" : "6382569383",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881243fb83922f18c661d64"),
+        "name" : "Aaditi Gonugade",
+        "email" : "aaditigonugade3@gmail.com",
+        "mobile" : "9529054994",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+Type "it" for more
+> it
+{
+        "_id" : ObjectId("68813043b83922f18c661db2"),
+        "name" : "Vyshnavi ",
+        "email" : "vyshnavinukala1@gmail.com",
+        "mobile" : "6301754279",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("688132afb83922f18c661dc8"),
+        "name" : "Gandige Priyanka",
+        "email" : "gandigep@gmail.com",
+        "mobile" : "7569898068",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("688135ffb83922f18c661dd4"),
+        "name" : "Aneesh ahammed",
+        "email" : "aneeshahmd4@gmail.com",
+        "mobile" : "8111069155",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68813c2ab83922f18c661df0"),
+        "name" : "Nikhil Sahu",
+        "email" : "nikhilsahu2507@gmail.com",
+        "mobile" : "9303392620",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("688144e8b83922f18c661e28"),
+        "name" : "Asish Shreyas",
+        "email" : "asish.shreyas@gmail.com",
+        "mobile" : "9916281560",
+        "training_mode" : "online_training",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("688149cfb83922f18c661e3a"),
+        "name" : "Gokul G",
+        "email" : "gokul.g.it.mec@gmail.com",
+        "mobile" : "919043340812",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68819177b83922f18c661ee9"),
+        "name" : "HINDUJA P",
+        "email" : "hindujap2003@gmail.com",
+        "mobile" : "7975818819",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68819623b83922f18c661f13"),
+        "name" : "Triveni Jammigumpula",
+        "email" : "thrivenijammigumpula1234@gmail.com",
+        "mobile" : "7989723003",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68819692b83922f18c661f1d"),
+        "name" : "Yathin Acharya",
+        "email" : "yathinacharya9633@gmail.com",
+        "mobile" : "8088040218",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68819d04b83922f18c661f38"),
+        "name" : "Saravana kumar",
+        "email" : "sarvanr134@gmail.com",
+        "mobile" : "9361102449",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881aa02b83922f18c661f72"),
+        "name" : "Dinesh S ",
+        "email" : "sankardineshd@gmail.com",
+        "mobile" : "7339191273",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881aa39b83922f18c661f7c"),
+        "name" : "Gadidala Kiran Kumar Goud",
+        "email" : "kirankumar.gadidala111@gmail.com",
+        "mobile" : "7013400001",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881b336b83922f18c661fa3"),
+        "name" : "Disha.M",
+        "email" : "disha.m142004@gmail.com",
+        "mobile" : "9740736031",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881b431b83922f18c661fb4"),
+        "name" : "Shalini K",
+        "email" : "shalinikuberappa@gmail.com",
+        "mobile" : "6360159942",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881b454b83922f18c661fb6"),
+        "name" : "Nithis kumar ",
+        "email" : "nithishkumarn248@gmail.com",
+        "mobile" : "1919677711206",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881b9f1b83922f18c661fdf"),
+        "name" : "M Sanjeev ",
+        "email" : "sanjureddy6440@gmail.com",
+        "mobile" : "7204248665",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881c02fb83922f18c661fef"),
+        "name" : "Chaithra N ",
+        "email" : "chaithran247@gmail.com",
+        "mobile" : "8792671513",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881c356b83922f18c662012"),
+        "name" : "YUGESH K",
+        "email" : "yashyugesh7@gmail.com",
+        "mobile" : "6379718677",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881c6b8b83922f18c66202e"),
+        "name" : "Akuthota Keerthana",
+        "email" : "akeerthanapatel@gmail.com",
+        "mobile" : "9963161348",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881cdf1b83922f18c662044"),
+        "name" : "Lavanya Rajput",
+        "email" : "lavanyarajput234@gmail.com",
+        "mobile" : "8792002830",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+Type "it" for more
+> it
+{
+        "_id" : ObjectId("6881ce56b83922f18c66204a"),
+        "name" : "Bhavani Hiremath",
+        "email" : "bhavaniswamy56@gmail.com",
+        "mobile" : "9000533205",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881cfd9b83922f18c662057"),
+        "name" : "Akash C",
+        "email" : "cakash0712@gmail.com",
+        "mobile" : "7806854956",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881db09b83922f18c6620ac"),
+        "name" : "Niraj Vernekar",
+        "email" : "nirajvernekar56@gmail.com",
+        "mobile" : "9591047324",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881dcafb83922f18c6620b6"),
+        "name" : "G Parvathy",
+        "email" : "gparvathy45@gmail.com",
+        "mobile" : "9360602315",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881de1db83922f18c6620c0"),
+        "name" : "Maddipati Sandeep",
+        "email" : "maddipatisandeep5@gmail.com",
+        "mobile" : "8096176133",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881e795b83922f18c6620d6"),
+        "name" : "Arjun M",
+        "email" : "arjunmohanbabu204@gmail.com",
+        "mobile" : "916381996741",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881f714b83922f18c662105"),
+        "name" : "Madhumitha R",
+        "email" : "mathuramasamy@gmail.com",
+        "mobile" : "6381633360",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881f9e3b83922f18c66210b"),
+        "name" : "GUHAN.R",
+        "email" : "gooksguha47@gmail.com",
+        "mobile" : "9566511319",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6881fc6bb83922f18c662129"),
+        "name" : "Bharathi N D",
+        "email" : "bharathiraj2019@gmail.com",
+        "mobile" : "7795813905",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6882042bb83922f18c66215d"),
+        "name" : "H Mohammad Iqbal",
+        "email" : "iqbalbasha159@gmail.com",
+        "mobile" : "919902717758",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("688204a8b83922f18c662167"),
+        "name" : "Saranya B",
+        "email" : "saranyasaru9980@gmail.com",
+        "mobile" : "8105543551",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("688208bcb83922f18c66218b"),
+        "name" : "Gowthami Nakkella",
+        "email" : "nakkellagowthami@gmail.com",
+        "mobile" : "917416418361",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68821961b83922f18c6621d6"),
+        "name" : "Rahul Chodagiri",
+        "email" : "rahul709347@gmail.com",
+        "mobile" : "7731042828",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68821c6db83922f18c6621fb"),
+        "name" : "PRAJWAL DM",
+        "email" : "prajwalprajju338@gmail.com",
+        "mobile" : "7483498212",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68821cafb83922f18c6621fd"),
+        "name" : "PRAJWAL D M ",
+        "email" : "prajwalprajju338@gmail.com",
+        "mobile" : "7483498212",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68822113b83922f18c662213"),
+        "name" : "Subhanu R",
+        "email" : "subhanurajan@gmail.com",
+        "mobile" : "9994885876",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("688226c5b83922f18c662235"),
+        "name" : "darshan gk",
+        "email" : "darshangk01@gmail.com",
+        "mobile" : "7337657963",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68822dd0b83922f18c662260"),
+        "name" : "Chaitali Joshi",
+        "email" : "chaitalijoshi130@gmail.com",
+        "mobile" : "918971355102",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68822e8bb83922f18c662266"),
+        "name" : "THIKKABATLA SUNIL ",
+        "email" : "sunilkuruba9989@gmail.com",
+        "mobile" : "6303035543",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68823cf1b83922f18c6622b5"),
+        "name" : "Jerline Anne S S",
+        "email" : "jerlineanne.ss@gmail.com",
+        "mobile" : "9952393725",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+Type "it" for more
+> it
+{
+        "_id" : ObjectId("68824c57b83922f18c6622ff"),
+        "name" : "Naveenkumar M",
+        "email" : "naveenkumarm02123@gmail.com",
+        "mobile" : "9025112368",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68825369b83922f18c66232e"),
+        "name" : "Shaik FASIHA TARANNUM ",
+        "email" : "fasihataranum786@gmail.com",
+        "mobile" : "9381553474",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6882536db83922f18c662332"),
+        "name" : "Vivekananda m patil",
+        "email" : "vp8088167807@gmail.com",
+        "mobile" : "8088167807",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68825473b83922f18c662342"),
+        "name" : "Ghani Sadeed Saliha ",
+        "email" : "ghanisadeed27@outlook.com",
+        "mobile" : "9342444151",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68825a31b83922f18c66238b"),
+        "name" : "Deepthi",
+        "email" : "deepthideepu3328@gmail.com",
+        "mobile" : "919390704240",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68825af7b83922f18c662399"),
+        "name" : "ArunKumar",
+        "email" : "karun398858@gmail.com",
+        "mobile" : "9345330287",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68825c34b83922f18c6623ad"),
+        "name" : "Ajay Kanna",
+        "email" : "ajaykanna121@gmail.com",
+        "mobile" : "9597293244",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68826046b83922f18c6623c1"),
+        "name" : "Ramakrishna gari Harish ",
+        "email" : "harishputtamma@gmail.com",
+        "mobile" : "916304365661",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("688263c6b83922f18c6623e3"),
+        "name" : "Santhosh Kumar Singala",
+        "email" : "singalasanthoshkumar@gmail.com",
+        "mobile" : "919347983868",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("688266e7b83922f18c662401"),
+        "name" : "Sreenivasan S",
+        "email" : "sreenivasan7624@gmail.com",
+        "mobile" : "9092321296",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6882685fb83922f18c66241f"),
+        "name" : "Surya ",
+        "email" : "suryasandy527@gmail.com",
+        "mobile" : "9080144731",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68826876b83922f18c662421"),
+        "name" : "Surya ",
+        "email" : "suryasandy527@gmail.com",
+        "mobile" : "9080144731",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68826909b83922f18c662427"),
+        "name" : "Aishwarya Math",
+        "email" : "learningsantosh777@gmail.com",
+        "mobile" : "7975101383",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68826fe5b83922f18c66245a"),
+        "name" : "Vijendra",
+        "email" : "vijendra74837@gmail.com",
+        "mobile" : "7483783078",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68827f72b83922f18c66249a"),
+        "name" : "M PREM TEJ REDDY",
+        "email" : "premtejreddyreddy@gmail.com",
+        "mobile" : "9949586280",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68828502b83922f18c6624a5"),
+        "name" : "AKASH RAJ",
+        "email" : "akashraj4530@gmail.com",
+        "mobile" : "7025061669",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6882d66db83922f18c6624d1"),
+        "name" : "naveen naveen",
+        "email" : "naveenkumarnaveenkumarmr984@gmail.com",
+        "mobile" : "9901116980",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6882daadb83922f18c6624d7"),
+        "name" : "Karthik Chandhru M ",
+        "email" : "karthikchandhru370@gmail.com",
+        "mobile" : "8807393370",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6882ec36b83922f18c6624e1"),
+        "name" : "Mohideen",
+        "email" : "maheenmohideen@gmail.com",
+        "mobile" : "8870573574",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6882f400b83922f18c6624eb"),
+        "name" : "Mallesh B",
+        "email" : "malleshcb2001@gmail.com",
+        "mobile" : "8880417031",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+Type "it" for more
+> it
+{
+        "_id" : ObjectId("6882fa0eb83922f18c662509"),
+        "name" : "Musturu Lavanya",
+        "email" : "musturulavanya18@gmail.com",
+        "mobile" : "9701880159",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68831662b83922f18c66253e"),
+        "name" : "Joshva Sesaiyan",
+        "email" : "joshvajacksp3d@gmail.com",
+        "mobile" : "7358527667",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("688317bab83922f18c662544"),
+        "name" : "B S Nandan Kishore ",
+        "email" : "bsnandankishore@gmail.com",
+        "mobile" : "7975146559",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68832574b83922f18c66255b"),
+        "name" : "vaibhav Pathak",
+        "email" : "vaibhavpathak506@gmail.com",
+        "mobile" : "8171482953",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6883268bb83922f18c662561"),
+        "name" : "Priyanka P U",
+        "email" : "priyankaumesh124@gmail.com",
+        "mobile" : "8197781819",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68832bddb83922f18c662573"),
+        "name" : "Manichandu Doniparthy ",
+        "email" : "doniparthi.manichandu2003@gmail.com",
+        "mobile" : "6301627756",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68832cbab83922f18c662579"),
+        "name" : "Gunasekaran",
+        "email" : "gunasubramani224@gmail.com",
+        "mobile" : "6382602903",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("688334cbb83922f18c6625a5"),
+        "name" : "Sharmila",
+        "email" : "sharmilaazhagu2003@gmail.com",
+        "mobile" : "918778758143",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68833ca0b83922f18c6625b7"),
+        "name" : "Chandru",
+        "email" : "kumarchandru318@gmail.com",
+        "mobile" : "919597378669",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68833fb1b83922f18c6625cf"),
+        "name" : "Manjuvani BM",
+        "email" : "manjuvanibmanju@gmail.com",
+        "mobile" : "7483327784",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("688343bab83922f18c6625df"),
+        "name" : "Naseel",
+        "email" : "ptnaseel@gmail.com",
+        "mobile" : "6235639468",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68834872b83922f18c6625f9"),
+        "name" : "Shreya Rao",
+        "email" : "raoashreya979@gmail.com",
+        "mobile" : "8951729730",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6883710ab83922f18c662671"),
+        "name" : "Gayatri Dhore ",
+        "email" : "gayatridhore0707@gmail.com",
+        "mobile" : "9545196135",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68837357b83922f18c662679"),
+        "name" : "Akash Duradundi",
+        "email" : "akashduradundi324@gmail.com",
+        "mobile" : "9019297303",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6883742bb83922f18c66267f"),
+        "name" : "Anitha G",
+        "email" : "anithagajendran25@gmail.com",
+        "mobile" : "9790827118",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68837877b83922f18c662689"),
+        "name" : "Navya Mahesh Naik",
+        "email" : "navyanaik826@gmail.com",
+        "mobile" : "8618495198",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6883830bb83922f18c6626ab"),
+        "name" : "Chethan Reddy",
+        "email" : "reddychethan794@gmail.com",
+        "mobile" : "7204155128",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68838ee8b83922f18c6626cc"),
+        "name" : "Prajwal Kulkarni",
+        "email" : "prajwalkulkarni973@gmail.com",
+        "mobile" : "9731614122",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6883977eb83922f18c6626e1"),
+        "name" : "G JANARDHANA",
+        "email" : "janardhanag776@gmail.com",
+        "mobile" : "917901045793",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6883bc8eb83922f18c662725"),
+        "name" : "Sandeepkumar ",
+        "email" : "msandeepkumar326@gmail.com",
+        "mobile" : "9502804027",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+Type "it" for more
+> it
+{
+        "_id" : ObjectId("6884542eb83922f18c662759"),
+        "name" : "Ranjeet bisen ",
+        "email" : "bisenranjeet456@gmail.com",
+        "mobile" : "9399026797",
+        "training_mode" : "online_training",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6884a73fb83922f18c6627e7"),
+        "name" : "Suhas N",
+        "email" : "suhas7104@gmail.com",
+        "mobile" : "7760379131",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("688508f9b83922f18c662933"),
+        "name" : "Abhay Manjunath",
+        "email" : "abhay.manjunath.19@gmail.com",
+        "mobile" : "07204267429",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68858fdeb83922f18c662980"),
+        "name" : "Aditya Gaurav",
+        "email" : "adityagaurav1908@gmail.com",
+        "mobile" : "9660690765",
+        "training_mode" : "online_training",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68876345b83922f18c662a82"),
+        "name" : "Nitkarsh Mishra",
+        "email" : "nitkarshmishra04@gmail.com",
+        "mobile" : "09522239026",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68876414b83922f18c662a8b"),
+        "name" : "Nitkarsh Mishra",
+        "email" : "nitkarshmishra04@gmail.com",
+        "mobile" : "09522239026",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68876a70b83922f18c662aa2"),
+        "name" : "Aishwarya ",
+        "email" : "learningsantosh777@gmail.com",
+        "mobile" : "9538389262",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("68878a01b83922f18c662abf"),
+        "name" : "Mahendra Patel",
+        "email" : "09mahendrapatel@gmail.com",
+        "mobile" : "7089579018",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
+{
+        "_id" : ObjectId("6887d264b83922f18c662b18"),
+        "name" : "Oluwaponmile",
+        "email" : "ponmilejoshua12@gmail.com",
+        "mobile" : "09067840826",
+        "whatsapp_number" : "",
+        "reason_for_enquiry" : "",
+        "training_mode" : "",
+        "message" : "",
+        "__v" : 0
+}
